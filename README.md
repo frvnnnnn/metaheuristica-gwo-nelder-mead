@@ -33,7 +33,7 @@ GWO explora bien el espacio de búsqueda, pero puede refinar con lentitud cerca 
 - **Frente a GWO puro no hubo mejora:** GWO puro ganó con significancia estadística en Sphere, Rastrigin y Ackley, y en las otras cuatro funciones no hubo diferencia significativa.
 - Conclusión: con un presupuesto fijo de evaluaciones, lo que Nelder-Mead consume no se compensa con mejor refinamiento. Es un resultado negativo, pero medido con rigor.
 
-![Curvas de convergencia](figuras/curvas_convergencia.png)
+![Curvas de convergencia](curvas%20de%20convergencia.png)
 
 ## Cómo ejecutarlo
 
